@@ -2,7 +2,9 @@
 
 Live widgets for [Bonjourr](https://bonjourr.fr), drawn by a small Python server on your machine. No browser extension, no JavaScript on the page: only Bonjourr's own custom CSS box.
 
-![The author's new tab, with made-up events: the agenda on the left, the next-event ring on the right](docs/screenshot.png)
+![A Bonjourr new tab with the agenda on the left and the next-event ring on the right, during a made-up workday](docs/screenshot.jpg)
+
+<sub>Shown with a custom Catppuccin theme. The widgets work on any Bonjourr look.</sub>
 
 Two widgets come with it:
 
@@ -15,14 +17,7 @@ Both update by themselves while the tab is open.
 
 ## How it works
 
-Bonjourr will not run code you give it, but it will load CSS. That is enough:
-
-```
-Bonjourr custom CSS                  your machine
-@import url(127.0.0.1:7788/…)  ───►  engine.py ──► widget.render() → SVG
-                                        │
-card::before { background: url(…svg) } ◄┘  (kept open, new frame on every change)
-```
+![How it works: Bonjourr loads CSS from a local Python server, which streams each widget as a live SVG and turns clicks into redirects](docs/how-it-works.png)
 
 1. **Drawing.** Each widget returns an SVG. The engine puts it as the background of one of Bonjourr's cards (notes, pomodoro…) and hides what the card had inside.
 2. **Live.** The SVG is sent as `multipart/x-mixed-replace`, the same way an MJPEG webcam streams. The browser keeps the connection open and swaps the picture each time the engine sends a new one, which only happens when the drawing changes. Animations inside the SVG (SMIL) keep running between frames.

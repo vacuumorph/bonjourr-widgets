@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b4befe"/>
+    </marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#a6e3a1"/>
+    </marker>
+    <marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#fab387"/>
+    </marker>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#313244"/></pattern>
+  </defs>
+
+  <rect width="1200" height="620" rx="18" fill="#1e1e2e"/>
+  <rect width="1200" height="620" rx="18" fill="url(#dots)"/>
+
+  <!-- Browser -->
+  <rect x="40" y="70" width="400" height="500" rx="14" fill="#181825" stroke="#45475a"/>
+  <circle cx="64" cy="94" r="5" fill="#f38ba8"/><circle cx="82" cy="94" r="5" fill="#f9e2af"/><circle cx="100" cy="94" r="5" fill="#a6e3a1"/>
+  <text x="124" y="99" font-size="14" fill="#a6adc8">New tab · Bonjourr</text>
+  <line x1="40" y1="116" x2="440" y2="116" stroke="#313244"/>
+
+  <text x="64" y="150" font-size="12" font-weight="600" letter-spacing="1.2" fill="#7f849c">CUSTOM CSS</text>
+  <rect x="64" y="162" width="352" height="40" rx="8" fill="#11111b" stroke="#313244"/>
+  <text x="80" y="187" font-size="13" font-family="'JetBrains Mono', ui-monospace, monospace" fill="#cdd6f4">@import url("127.0.0.1:7788/…")</text>
+
+  <text x="64" y="240" font-size="12" font-weight="600" letter-spacing="1.2" fill="#7f849c">A BONJOURR CARD</text>
+  <rect x="64" y="252" width="352" height="200" rx="12" fill="#313244" fill-opacity=".45" stroke="#585b70"/>
+  <text x="84" y="280" font-size="12" font-weight="700" letter-spacing="1.4" fill="#b4befe">TODAY</text>
+  <g font-size="13" font-family="'JetBrains Mono', ui-monospace, monospace">
+    <text x="84" y="312" fill="#585b70" text-decoration="line-through">09:00  Daily standup</text>
+    <rect x="74" y="327" width="332" height="26" rx="13" fill="#b4befe" fill-opacity=".14"/>
+    <text x="84" y="345" fill="#cdd6f4">15:30  Design sync</text>
+    <text x="84" y="378" fill="#cdd6f4">16:30  Deploy window</text>
+  </g>
+  <rect x="74" y="327" width="332" height="26" rx="13" fill="none" stroke="#fab387" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="84" y="425" font-size="12" fill="#a6adc8">The drawing is the card's background.</text>
+  <text x="84" y="442" font-size="12" fill="#fab387">Dashed: an invisible link sits on top.</text>
+
+  <text x="64" y="500" font-size="12" font-weight="600" letter-spacing="1.2" fill="#7f849c">PINNED LINK GROUP</text>
+  <g font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" fill="#a6adc8">
+    <rect x="64" y="512" width="80" height="30" rx="7" fill="#11111b" stroke="#313244"/><text x="76" y="532">/slot/0</text>
+    <rect x="152" y="512" width="80" height="30" rx="7" fill="#11111b" stroke="#fab387"/><text x="164" y="532" fill="#fab387">/slot/1</text>
+    <rect x="240" y="512" width="80" height="30" rx="7" fill="#11111b" stroke="#313244"/><text x="252" y="532">/slot/2</text>
+    <text x="334" y="532">…</text>
+  </g>
+
+  <!-- Server -->
+  <rect x="760" y="70" width="400" height="500" rx="14" fill="#181825" stroke="#45475a"/>
+  <text x="784" y="99" font-size="14" fill="#a6adc8">Your machine · Python</text>
+  <line x1="760" y1="116" x2="1160" y2="116" stroke="#313244"/>
+
+  <rect x="784" y="140" width="352" height="220" rx="12" fill="#b4befe" fill-opacity=".1" stroke="#b4befe"/>
+  <text x="804" y="174" font-size="17" font-weight="600" fill="#cdd6f4">engine.py</text>
+  <text x="804" y="202" font-size="13" fill="#a6adc8">One small local server:</text>
+  <g font-size="13" fill="#cdd6f4">
+    <circle cx="810" cy="232" r="3" fill="#b4befe"/><text x="822" y="237">serves the CSS</text>
+    <circle cx="810" cy="272" r="3" fill="#a6e3a1"/><text x="822" y="277">streams each widget's drawing</text>
+    <circle cx="810" cy="312" r="3" fill="#fab387"/><text x="822" y="317">turns a click into a redirect</text>
+  </g>
+
+  <g font-size="14">
+    <rect x="784" y="392" width="168" height="72" rx="12" fill="#313244" fill-opacity=".6" stroke="#585b70"/>
+    <text x="802" y="422" font-weight="600" fill="#cdd6f4">Agenda</text>
+    <text x="802" y="445" font-size="12" fill="#a6adc8">render() → SVG</text>
+    <rect x="968" y="392" width="168" height="72" rx="12" fill="#313244" fill-opacity=".6" stroke="#585b70"/>
+    <text x="986" y="422" font-weight="600" fill="#cdd6f4">Next event</text>
+    <text x="986" y="445" font-size="12" fill="#a6adc8">render() → SVG</text>
+  </g>
+  <path d="M868 392 V 360" stroke="#585b70" stroke-width="1.5"/>
+  <path d="M1052 392 V 360" stroke="#585b70" stroke-width="1.5"/>
+
+  <rect x="784" y="494" width="352" height="56" rx="12" fill="#11111b" stroke="#313244"/>
+  <text x="804" y="518" font-size="14" font-weight="600" fill="#cdd6f4">Your calendar</text>
+  <text x="804" y="538" font-size="12" fill="#a6adc8">.ics link (Google, Outlook, Apple) or demo</text>
+  <path d="M960 494 V 464" stroke="#585b70" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- Flows -->
+  <g font-size="13">
+    <path d="M440 182 C 600 182, 620 200, 784 200" fill="none" stroke="#b4befe" stroke-width="2" marker-end="url(#a)"/>
+    <circle cx="520" cy="152" r="13" fill="#b4befe"/><text x="520" y="157" font-weight="700" fill="#11111b" text-anchor="middle">1</text>
+    <text x="542" y="148" fill="#cdd6f4">CSS: where each widget goes</text>
+
+    <path d="M784 272 C 620 272, 560 300, 418 300" fill="none" stroke="#a6e3a1" stroke-width="2" marker-end="url(#g)"/>
+    <circle cx="520" cy="250" r="13" fill="#a6e3a1"/><text x="520" y="255" font-weight="700" fill="#11111b" text-anchor="middle">2</text>
+    <text x="542" y="246" fill="#cdd6f4">Live SVG over one open connection,</text>
+    <text x="542" y="264" font-size="12" fill="#a6adc8">a new frame only when it changes</text>
+
+    <path d="M232 512 C 232 430, 600 312, 784 312" fill="none" stroke="#fab387" stroke-width="2" marker-end="url(#p)"/>
+    <circle cx="520" cy="430" r="13" fill="#fab387"/><text x="520" y="435" font-weight="700" fill="#11111b" text-anchor="middle">3</text>
+    <text x="542" y="426" fill="#cdd6f4">Click → /slot/1 → 302</text>
+    <text x="542" y="445" font-size="12" fill="#a6adc8">to the event's Meet link</text>
+  </g>
+
+  <text x="40" y="44" font-size="20" font-weight="700" fill="#cdd6f4">How it works</text>
+  <text x="200" y="44" font-size="14" fill="#7f849c">Bonjourr only loads CSS. That is enough. No extension, no JavaScript, no dependencies.</text>
+</svg>
